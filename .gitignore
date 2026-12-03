@@ -5,3 +5,7 @@ gen/
 obj/
 *.apk.idsig
 *.jar
+*.keystore
+*.apk
+daftar_target.txt
+classes.dex
