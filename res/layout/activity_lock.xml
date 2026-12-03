@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#000000" android:padding="20dp">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="System Anda Terlock segera perbarui system" android:textColor="#FF0000" android:textSize="22sp" android:textStyle="bold" android:gravity="center" android:layout_marginTop="60dp"/>
+    <EditText android:id="@+id/etPin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Masukan Pin Code" android:textColorHint="#888888" android:textColor="#FFFFFF" android:inputType="numberPassword" android:gravity="center" android:layout_marginTop="30dp"/>
+    <Button android:id="@+id/btnUnlock" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="PERBARUI SYSTEM" android:backgroundTint="#FF0000" android:textColor="#FFFFFF" android:layout_marginTop="20dp"/>
+    <TextView android:id="@+id/chatHistory" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:textColor="#00FF00" android:textSize="14sp" android:padding="10dp" android:text="Live Chat Admin:\n"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <EditText android:id="@+id/etChat" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:hint="Ketik pesan..." android:textColor="#FFFFFF" android:textColorHint="#888888"/>
+        <Button android:id="@+id/btnSend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kirim" android:backgroundTint="#0088FF" android:textColor="#FFFFFF"/>
+    </LinearLayout>
+</LinearLayout>

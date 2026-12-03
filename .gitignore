@@ -1,0 +1,7 @@
+auth_info_random/
+status.txt
+active.txt
+gen/
+obj/
+*.apk.idsig
+*.jar
